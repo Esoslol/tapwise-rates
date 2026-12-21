@@ -1,0 +1,665 @@
+{
+ "version": "2026-12-19.1",
+ "cards": [
+  {
+   "id": "citi-rewards",
+   "bank": "Citi",
+   "name": "Citi Rewards",
+   "network": "Mastercard",
+   "type": "miles",
+   "color": "#0f4c81",
+   "base": 0.4,
+   "period": "statement",
+   "rules": [
+    {
+     "id": "online",
+     "label": "4 mpd online",
+     "rate": 4,
+     "channels": [
+      "online"
+     ],
+     "excludeCategories": [
+      "travel"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "online",
+     "spendCap": 1000
+    }
+   ],
+   "notes": [
+    "Online travel and in-app mobile wallet payments are excluded."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "dbs-wwmc",
+   "bank": "DBS",
+   "name": "Woman's World Card",
+   "network": "Mastercard",
+   "type": "miles",
+   "color": "#1d1d1f",
+   "base": 0.4,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "online",
+     "label": "4 mpd online",
+     "rate": 4,
+     "channels": [
+      "online"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "online",
+     "spendCap": 1000
+    }
+   ],
+   "notes": [
+    "Open to men too, despite the name."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "uob-ladys",
+   "bank": "UOB",
+   "name": "Lady's Card",
+   "network": "Mastercard",
+   "type": "miles",
+   "color": "#b0306a",
+   "base": 0.4,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "chosen",
+     "label": "4 mpd on your chosen category",
+     "rate": 4,
+     "chooseFrom": [
+      "dining",
+      "shopping",
+      "travel",
+      "transport",
+      "entertainment",
+      "groceries"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "chosen",
+     "spendCap": 1000
+    }
+   ],
+   "notes": [
+    "Pick one bonus category each quarter in the UOB app.",
+    "Extra 2 mpd with S$10,000 in a UOB Lady's Savings Account (not modelled yet)."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19",
+   "unverified": true
+  },
+  {
+   "id": "hsbc-revolution",
+   "bank": "HSBC",
+   "name": "Revolution",
+   "network": "Visa",
+   "type": "miles",
+   "color": "#db0011",
+   "base": 0.4,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "4 mpd dining & travel",
+     "rate": 4,
+     "categories": [
+      "dining",
+      "travel"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "spendCap": 1000
+    }
+   ],
+   "notes": [
+    "Fast food (MCC 5814) does not earn the bonus.",
+    "8 mpd if you keep S$50,000 in an HSBC Everyday Global Account (not modelled yet)."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "uob-ppv",
+   "bank": "UOB",
+   "name": "Preferred Platinum Visa",
+   "network": "Visa",
+   "type": "miles",
+   "color": "#2b2f6b",
+   "base": 0.4,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "mobile",
+     "label": "4 mpd Apple Pay / Google Pay",
+     "rate": 4,
+     "channels": [
+      "mobile"
+     ],
+     "capGroup": "bonus"
+    },
+    {
+     "id": "online",
+     "label": "4 mpd on selected online spend",
+     "rate": 4,
+     "channels": [
+      "online"
+     ],
+     "categories": [
+      "food_delivery",
+      "groceries",
+      "entertainment",
+      "shopping",
+      "transport"
+     ],
+     "capGroup": "bonus"
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "spendCap": 600
+    }
+   ],
+   "notes": [
+    "Tapping the physical card does not count; pay with your phone."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "uob-visa-signature",
+   "bank": "UOB",
+   "name": "Visa Signature",
+   "network": "Visa",
+   "type": "miles",
+   "color": "#3a3a3a",
+   "base": 0.4,
+   "period": "statement",
+   "minSpend": 1000,
+   "rules": [
+    {
+     "id": "tap",
+     "label": "4 mpd contactless",
+     "rate": 4,
+     "channels": [
+      "contactless",
+      "mobile"
+     ],
+     "capGroup": "bonus"
+    },
+    {
+     "id": "fcy",
+     "label": "4 mpd overseas",
+     "rate": 4,
+     "overseas": true,
+     "capGroup": "bonus"
+    },
+    {
+     "id": "petrol",
+     "label": "4 mpd petrol",
+     "rate": 4,
+     "categories": [
+      "petrol"
+     ],
+     "capGroup": "bonus"
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "spendCap": 1200
+    }
+   ],
+   "notes": [
+    "Needs S$1,000 in a statement month before any bonus is paid."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19",
+   "unverified": true
+  },
+  {
+   "id": "maybank-xl",
+   "bank": "Maybank",
+   "name": "XL Rewards",
+   "network": "Mastercard",
+   "type": "miles",
+   "color": "#f5b400",
+   "base": 0.4,
+   "period": "calendar",
+   "minSpend": 500,
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "4 mpd dining, travel & overseas",
+     "rate": 4,
+     "categories": [
+      "dining",
+      "travel"
+     ]
+    },
+    {
+     "id": "fcy",
+     "label": "4 mpd overseas",
+     "rate": 4,
+     "overseas": true,
+     "capGroup": "bonus"
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "spendCap": 1000
+    }
+   ],
+   "notes": [
+    "Needs S$500 in a calendar month."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "maybank-world",
+   "bank": "Maybank",
+   "name": "World Mastercard",
+   "network": "Mastercard",
+   "type": "miles",
+   "color": "#4a3b2a",
+   "base": 0.4,
+   "baseOverseas": 1.2,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "petrol",
+     "label": "4 mpd petrol, uncapped",
+     "rate": 4,
+     "categories": [
+      "petrol"
+     ],
+     "local": true,
+     "channels": [
+      "contactless",
+      "mobile",
+      "chip"
+     ]
+    },
+    {
+     "id": "fcy",
+     "label": "2.8 mpd overseas",
+     "rate": 2.8,
+     "overseas": true,
+     "capGroup": "fcy",
+     "minSpend": 800
+    }
+   ],
+   "caps": [],
+   "notes": [
+    "The 2.8 mpd overseas rate needs S$800 card spend in the month."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19",
+   "unverified": true
+  },
+  {
+   "id": "ocbc-rewards",
+   "bank": "OCBC",
+   "name": "Rewards Card",
+   "network": "Visa",
+   "type": "miles",
+   "color": "#c8102e",
+   "base": 0.4,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "eshop",
+     "label": "6 mpd Shopee, Lazada, Taobao, TikTok Shop, Watsons",
+     "rate": 6,
+     "merchants": [
+      "shopee",
+      "lazada",
+      "taobao",
+      "tiktok-shop",
+      "watsons"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "eshop",
+     "spendCap": 1000
+    }
+   ],
+   "notes": [
+    "The 6 mpd offer ends 31 Mar 2027."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "uob-prvi",
+   "bank": "UOB",
+   "name": "PRVI Miles",
+   "network": "Visa",
+   "type": "miles",
+   "color": "#0b1f3a",
+   "base": 1.4,
+   "baseOverseas": 2.4,
+   "period": "calendar",
+   "rules": [],
+   "caps": [],
+   "notes": [
+    "General spending card: no caps, no categories."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19",
+   "unverified": true
+  },
+  {
+   "id": "citi-pm",
+   "bank": "Citi",
+   "name": "PremierMiles",
+   "network": "Mastercard",
+   "type": "miles",
+   "color": "#203040",
+   "base": 1.2,
+   "baseOverseas": 2.2,
+   "period": "statement",
+   "rules": [],
+   "caps": [],
+   "notes": [
+    "General spending card: no caps, no categories."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19",
+   "unverified": true
+  },
+  {
+   "id": "dbs-altitude",
+   "bank": "DBS",
+   "name": "Altitude Visa",
+   "network": "Visa",
+   "type": "miles",
+   "color": "#2a2a2a",
+   "base": 1.3,
+   "baseOverseas": 2.2,
+   "period": "calendar",
+   "rules": [],
+   "caps": [],
+   "notes": [
+    "General spending card: no caps, no categories."
+   ],
+   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
+   "checked": "2026-12-19",
+   "unverified": true
+  },
+  {
+   "id": "uob-absolute",
+   "bank": "UOB",
+   "name": "Absolute Cashback",
+   "network": "Amex",
+   "type": "cashback",
+   "color": "#5b6770",
+   "base": 1.7,
+   "period": "calendar",
+   "rules": [],
+   "caps": [],
+   "notes": [
+    "Amex: not accepted everywhere."
+   ],
+   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "citi-cbplus",
+   "bank": "Citi",
+   "name": "Cash Back+",
+   "network": "Mastercard",
+   "type": "cashback",
+   "color": "#6d7a88",
+   "base": 1.6,
+   "period": "statement",
+   "rules": [],
+   "caps": [],
+   "notes": [],
+   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "ocbc-365",
+   "bank": "OCBC",
+   "name": "365 Card",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#e03a3e",
+   "base": 0.25,
+   "period": "calendar",
+   "minSpend": 800,
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "6% groceries, dining, transport & petrol",
+     "rate": 6,
+     "categories": [
+      "groceries",
+      "dining",
+      "food_delivery",
+      "transport",
+      "petrol"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "rewardCap": 160
+    }
+   ],
+   "notes": [
+    "Rates from 1 Nov 2026. Needs S$800 in the month."
+   ],
+   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
+   "checked": "2026-12-19",
+   "unverified": true
+  },
+  {
+   "id": "citi-cashback",
+   "bank": "Citi",
+   "name": "Cash Back Card",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#00427a",
+   "base": 0.25,
+   "period": "statement",
+   "minSpend": 800,
+   "rules": [
+    {
+     "id": "food",
+     "label": "6% dining & groceries",
+     "rate": 6,
+     "categories": [
+      "dining",
+      "groceries"
+     ],
+     "capGroup": "all"
+    },
+    {
+     "id": "petrol",
+     "label": "8% petrol",
+     "rate": 8,
+     "categories": [
+      "petrol"
+     ],
+     "capGroup": "all"
+    }
+   ],
+   "caps": [
+    {
+     "id": "all",
+     "rewardCap": 80
+    }
+   ],
+   "notes": [
+    "Needs S$800 in the statement month."
+   ],
+   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "uob-evol",
+   "bank": "UOB",
+   "name": "EVOL",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#ff5a1f",
+   "base": 0.3,
+   "period": "calendar",
+   "minSpend": 800,
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "10% online & mobile contactless",
+     "rate": 10,
+     "channels": [
+      "online",
+      "mobile"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "rewardCap": 30
+    }
+   ],
+   "notes": [
+    "Needs S$800 in the month."
+   ],
+   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
+   "checked": "2026-12-19",
+   "unverified": true
+  },
+  {
+   "id": "ocbc-frank",
+   "bank": "OCBC",
+   "name": "FRANK",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#00a19a",
+   "base": 0.3,
+   "period": "calendar",
+   "minSpend": 800,
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "8% online & contactless",
+     "rate": 8,
+     "channels": [
+      "online",
+      "mobile",
+      "contactless"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "rewardCap": 100
+    }
+   ],
+   "notes": [
+    "Also capped at S$25 per category (not modelled yet)."
+   ],
+   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
+   "checked": "2026-12-19",
+   "unverified": true
+  },
+  {
+   "id": "dbs-live-fresh",
+   "bank": "DBS",
+   "name": "Live Fresh",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#7ac143",
+   "base": 0.3,
+   "period": "calendar",
+   "minSpend": 800,
+   "rules": [
+    {
+     "id": "shop",
+     "label": "6% shopping",
+     "rate": 6,
+     "categories": [
+      "shopping"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "shop",
+     "rewardCap": 50
+    }
+   ],
+   "notes": [
+    "Needs S$800 in the month."
+   ],
+   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
+   "checked": "2026-12-19",
+   "unverified": true
+  },
+  {
+   "id": "hsbc-liveplus",
+   "bank": "HSBC",
+   "name": "Live+",
+   "network": "Mastercard",
+   "type": "cashback",
+   "color": "#4b0f2a",
+   "base": 0.3,
+   "period": "calendar",
+   "minSpend": 600,
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "5% dining, shopping & entertainment",
+     "rate": 5,
+     "categories": [
+      "dining",
+      "food_delivery",
+      "shopping",
+      "entertainment"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "rewardCap": 83
+    }
+   ],
+   "notes": [
+    "Real cap is S$250 per calendar quarter; shown here as about S$83 a month.",
+    "8% for the first two quarters after sign-up."
+   ],
+   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
+   "checked": "2026-12-19",
+   "unverified": true
+  }
+ ]
+}
