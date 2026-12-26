@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27.2",
+ "version": "2026-12-27.3",
  "cards": [
   {
    "id": "citi-rewards",
@@ -851,6 +851,484 @@
    "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "First year waived, then waived with more than S$12,500 spend a year."
+  },
+  {
+   "id": "sc-simply-cash",
+   "bank": "Standard Chartered",
+   "name": "Simply Cash",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#0473ea",
+   "base": 1.5,
+   "period": "statement",
+   "rules": [],
+   "caps": [],
+   "notes": [
+    "1.5% on everything, uncapped."
+   ],
+   "source": "https://www.sc.com/sg/credit-cards/simply-cash-credit-card/",
+   "checked": "2026-12-27",
+   "annualFee": 196.2,
+   "feeNote": "First year waived."
+  },
+  {
+   "id": "sc-journey",
+   "bank": "Standard Chartered",
+   "name": "Journey",
+   "network": "Visa",
+   "type": "miles",
+   "color": "#0a2a4a",
+   "base": 1.2,
+   "baseOverseas": 2,
+   "period": "statement",
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "3 mpd transport, food delivery & online groceries",
+     "rate": 3,
+     "categories": [
+      "transport",
+      "food_delivery"
+     ]
+    },
+    {
+     "id": "grocer",
+     "label": "3 mpd online groceries",
+     "rate": 3,
+     "categories": [
+      "groceries"
+     ],
+     "channels": [
+      "online"
+     ],
+     "capGroup": "bonus"
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "spendCap": 1000
+    }
+   ],
+   "notes": [
+    "The S$1,000 monthly bonus cap comes from MoneySmart; SC's page doesn't state it."
+   ],
+   "source": "https://www.sc.com/sg/credit-cards/journey-credit-card/",
+   "checked": "2026-12-27",
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "First year waived if you pick the fee-waived option when applying."
+  },
+  {
+   "id": "sc-smart",
+   "bank": "Standard Chartered",
+   "name": "Smart",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#38d200",
+   "base": 0.5,
+   "period": "statement",
+   "closedToNew": true,
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "8% fast food, coffee, SimplyGo & streaming",
+     "rate": 8,
+     "minSpend": 800,
+     "merchants": [
+      "mcdonalds",
+      "kfc",
+      "starbucks",
+      "simplygo",
+      "netflix",
+      "spotify"
+     ]
+    }
+   ],
+   "caps": [],
+   "notes": [
+    "Needs S$800 in the statement month (10% from S$1,500, not modelled).",
+    "SC no longer takes new applications."
+   ],
+   "source": "https://sc.com/sg/credit-cards/smart-credit-card",
+   "checked": "2026-12-27",
+   "annualFee": 99.19,
+   "feeNote": "S$91 before GST, charged from Dec 2025."
+  },
+  {
+   "id": "amex-true-cashback",
+   "bank": "American Express",
+   "name": "True Cashback",
+   "network": "Amex",
+   "type": "cashback",
+   "color": "#2e77bb",
+   "base": 1.5,
+   "period": "statement",
+   "rules": [],
+   "caps": [],
+   "notes": [
+    "1.5% on everything, uncapped; 3% on the first S$5,000 in your first 6 months.",
+    "Amex: not accepted everywhere."
+   ],
+   "source": "https://www.americanexpress.com/sg/credit-cards/true-cashback-card/",
+   "checked": "2026-12-27",
+   "annualFee": 174.4,
+   "feeNote": "First year waived."
+  },
+  {
+   "id": "amex-kf-ascend",
+   "bank": "American Express",
+   "name": "KrisFlyer Ascend",
+   "network": "Amex",
+   "type": "miles",
+   "color": "#1b2a4e",
+   "base": 1.5,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "sia",
+     "label": "2 mpd Singapore Airlines, Scoot & KrisShop",
+     "rate": 2,
+     "merchants": [
+      "sia",
+      "scoot",
+      "krisshop"
+     ]
+    },
+    {
+     "id": "grab",
+     "label": "2 mpd Grab",
+     "rate": 2,
+     "merchants": [
+      "grab",
+      "grabfood"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "grab",
+     "spendCap": 200
+    }
+   ],
+   "notes": [
+    "Miles go straight to KrisFlyer.",
+    "Amex: not accepted everywhere."
+   ],
+   "source": "https://www.americanexpress.com/sg/credit-cards/singapore-airlines-krisflyer-ascend-credit-card/",
+   "checked": "2026-12-27",
+   "annualFee": 397.85,
+   "feeNote": "Not waived; it comes with a yearly hotel night and lounge passes."
+  },
+  {
+   "id": "amex-kf",
+   "bank": "American Express",
+   "name": "KrisFlyer Credit Card",
+   "network": "Amex",
+   "type": "miles",
+   "color": "#24407a",
+   "base": 1.1,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "sia",
+     "label": "2 mpd Singapore Airlines & KrisShop",
+     "rate": 2,
+     "merchants": [
+      "sia",
+      "krisshop"
+     ]
+    },
+    {
+     "id": "grab",
+     "label": "3.1 mpd Grab",
+     "rate": 3.1,
+     "merchants": [
+      "grab",
+      "grabfood"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "grab",
+     "spendCap": 200
+    }
+   ],
+   "notes": [
+    "Overseas spend earns 2 mpd in June and December only (not modelled).",
+    "Amex: not accepted everywhere."
+   ],
+   "source": "https://www.americanexpress.com/sg/campaigns/singapore-airlines-krisflyer-credit-cards.html",
+   "checked": "2026-12-27",
+   "unverified": true,
+   "annualFee": 179.85,
+   "feeNote": "First year waived. Amex still shows the fee at the old 8% GST rate (S$178.20)."
+  },
+  {
+   "id": "hsbc-travelone",
+   "bank": "HSBC",
+   "name": "TravelOne",
+   "network": "Mastercard",
+   "type": "miles",
+   "color": "#2d2d2d",
+   "base": 1.2,
+   "baseOverseas": 2.4,
+   "period": "calendar",
+   "rules": [],
+   "caps": [],
+   "notes": [
+    "General spending card: no caps, no categories."
+   ],
+   "source": "https://www.hsbc.com.sg/credit-cards/products/travelone",
+   "checked": "2026-12-27",
+   "annualFee": 196.2,
+   "feeNote": "Waived from year two if you spend more than S$25,000 a year."
+  },
+  {
+   "id": "dbs-vantage",
+   "bank": "DBS",
+   "name": "Vantage",
+   "network": "Visa",
+   "type": "miles",
+   "color": "#111111",
+   "base": 1.4,
+   "baseOverseas": 2.2,
+   "period": "calendar",
+   "rules": [],
+   "caps": [],
+   "notes": [
+    "Needs S$120,000 yearly income.",
+    "Paying the fee gives 25,000 miles."
+   ],
+   "source": "https://milelion.com/2026/11/21/review-dbs-vantage-card/",
+   "checked": "2026-12-27",
+   "unverified": true,
+   "annualFee": 599.5,
+   "feeNote": "No first-year waiver; paying it gives 25,000 miles."
+  },
+  {
+   "id": "dbs-yuu",
+   "bank": "DBS",
+   "name": "yuu Card",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#5b2c83",
+   "base": 0.3,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "yuu-bonus",
+     "label": "18% at yuu merchants",
+     "rate": 18,
+     "minSpend": 800,
+     "capGroup": "yuu",
+     "merchants": [
+      "cold-storage",
+      "giant",
+      "guardian",
+      "seven-eleven",
+      "foodpanda",
+      "gojek",
+      "simplygo",
+      "singtel"
+     ]
+    },
+    {
+     "id": "yuu-base",
+     "label": "5% at yuu merchants",
+     "rate": 5,
+     "capGroup": "yuu",
+     "merchants": [
+      "cold-storage",
+      "giant",
+      "guardian",
+      "seven-eleven",
+      "foodpanda",
+      "gojek",
+      "simplygo",
+      "singtel"
+     ]
+    }
+   ],
+   "caps": [],
+   "notes": [
+    "18% needs S$800 card spend in the month and payments at 4 different yuu merchants (the 4 merchants are not checked here).",
+    "Rebates come as yuu Points; the miles option pays 10 mpd instead.",
+    "The 0.3% base rate on other spend comes from review sites."
+   ],
+   "source": "https://www.dbs.com.sg/personal/cards/credit-cards/dbs-yuu-cards",
+   "checked": "2026-12-27",
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "First year waived."
+  },
+  {
+   "id": "uob-one",
+   "bank": "UOB",
+   "name": "One Card",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#00337c",
+   "base": 0.3,
+   "period": "statement",
+   "rules": [
+    {
+     "id": "partners",
+     "label": "8.33% McDonald's, Grab, Shopee & SimplyGo",
+     "rate": 8.33,
+     "minSpend": 600,
+     "capGroup": "one",
+     "merchants": [
+      "mcdonalds",
+      "grab",
+      "grabfood",
+      "shopee",
+      "simplygo"
+     ]
+    },
+    {
+     "id": "general",
+     "label": "3.33% with S$600 spend",
+     "rate": 3.33,
+     "minSpend": 600,
+     "capGroup": "one"
+    }
+   ],
+   "caps": [
+    {
+     "id": "one",
+     "rewardCap": 20
+    }
+   ],
+   "notes": [
+    "Needs S$600 and 10 payments in each statement month, three months in a row; cashback is paid quarterly.",
+    "Higher tiers at S$1,000 and S$2,000 a month are not modelled; the cap shown is the S$600 tier's S$60 a quarter.",
+    "The extra cashback at partners has its own cap, which UOB's page states inconsistently."
+   ],
+   "source": "https://www.uob.com.sg/personal/cards/cashback/one-card.page",
+   "checked": "2026-12-27",
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "First year waived."
+  },
+  {
+   "id": "uob-krisflyer",
+   "bank": "UOB",
+   "name": "KrisFlyer UOB",
+   "network": "Mastercard",
+   "type": "miles",
+   "color": "#13294b",
+   "base": 1.2,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "sia",
+     "label": "3 mpd Singapore Airlines, Scoot & KrisShop",
+     "rate": 3,
+     "merchants": [
+      "sia",
+      "scoot",
+      "krisshop"
+     ]
+    },
+    {
+     "id": "bonus",
+     "label": "2.4 mpd dining, delivery, online shopping & transport",
+     "rate": 2.4,
+     "categories": [
+      "dining",
+      "food_delivery",
+      "transport"
+     ]
+    },
+    {
+     "id": "online",
+     "label": "2.4 mpd online shopping & travel",
+     "rate": 2.4,
+     "categories": [
+      "shopping",
+      "travel"
+     ],
+     "channels": [
+      "online"
+     ],
+     "capGroup": "bonus"
+    }
+   ],
+   "caps": [],
+   "notes": [
+    "2.4 mpd needs S$1,000 a year on Singapore Airlines, Scoot or KrisShop; otherwise 1.2 mpd (not checked here)."
+   ],
+   "source": "https://uob.com.sg/personal/cards/travel/krisflyer-card.page",
+   "checked": "2026-12-27",
+   "annualFee": 196.2,
+   "feeNote": "First year waived."
+  },
+  {
+   "id": "ocbc-90n",
+   "bank": "OCBC",
+   "name": "90°N Card",
+   "network": "Mastercard",
+   "type": "miles",
+   "color": "#0e3b5c",
+   "base": 1.3,
+   "baseOverseas": 2.1,
+   "period": "calendar",
+   "rules": [],
+   "caps": [],
+   "notes": [
+    "General spending card: no caps, no categories.",
+    "Miles can be taken as 1% cashback instead."
+   ],
+   "source": "https://www.ocbc.com/personal-banking/cards/90-degrees-travel-credit-card",
+   "checked": "2026-12-27",
+   "annualFee": 196.2,
+   "feeNote": "First year waived, then waived with S$10,000 spend a year."
+  },
+  {
+   "id": "maybank-horizon",
+   "bank": "Maybank",
+   "name": "Horizon Visa Signature",
+   "network": "Visa",
+   "type": "miles",
+   "color": "#7a5c1e",
+   "base": 0.4,
+   "baseOverseas": 1.2,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "local",
+     "label": "1.2 mpd dining, groceries, transport, petrol & travel",
+     "rate": 1.2,
+     "local": true,
+     "categories": [
+      "dining",
+      "food_delivery",
+      "groceries",
+      "transport",
+      "petrol",
+      "travel"
+     ]
+    },
+    {
+     "id": "fcy",
+     "label": "2.8 mpd overseas with S$800 spend",
+     "rate": 2.8,
+     "overseas": true,
+     "minSpend": 800
+    }
+   ],
+   "caps": [],
+   "notes": [
+    "Overseas spend earns 2.8 mpd once the month reaches S$800, else 1.2 mpd.",
+    "Local air tickets also earn 2.8 mpd (not modelled)."
+   ],
+   "source": "https://mainlymiles.com/2026/07/10/maybank-horizon-visa-signature-review-2026/",
+   "checked": "2026-12-27",
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "First three years waived, then waived with S$18,000 spend a year."
   }
  ]
 }
