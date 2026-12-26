@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27.3",
+ "version": "2026-12-27.4",
  "cards": [
   {
    "id": "citi-rewards",
@@ -1329,6 +1329,226 @@
    "unverified": true,
    "annualFee": 196.2,
    "feeNote": "First three years waived, then waived with S$18,000 spend a year."
+  },
+  {
+   "id": "posb-everyday",
+   "bank": "POSB",
+   "name": "Everyday Card",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#0b3d91",
+   "base": 0.3,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "delivery",
+     "label": "10% online food delivery",
+     "rate": 10,
+     "categories": [
+      "food_delivery"
+     ],
+     "minSpend": 800,
+     "capGroup": "bonus"
+    },
+    {
+     "id": "simplygo",
+     "label": "10% SimplyGo bus & train",
+     "rate": 10,
+     "merchants": [
+      "simplygo"
+     ],
+     "minSpend": 800,
+     "capGroup": "bonus"
+    },
+    {
+     "id": "dining",
+     "label": "5% dining",
+     "rate": 5,
+     "categories": [
+      "dining"
+     ],
+     "minSpend": 800,
+     "capGroup": "bonus"
+    },
+    {
+     "id": "eshop",
+     "label": "5% Amazon, Lazada, Shopee, RedMart, Taobao & TikTok Shop",
+     "rate": 5,
+     "merchants": [
+      "amazon",
+      "lazada",
+      "shopee",
+      "redmart",
+      "taobao",
+      "tiktok-shop"
+     ],
+     "minSpend": 800,
+     "capGroup": "bonus"
+    },
+    {
+     "id": "sheng-siong",
+     "label": "5% Sheng Siong",
+     "rate": 5,
+     "merchants": [
+      "sheng-siong"
+     ]
+    },
+    {
+     "id": "spc",
+     "label": "6% SPC petrol",
+     "rate": 6,
+     "merchants": [
+      "spc"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "rewardCap": 20
+    },
+    {
+     "id": "sheng-siong",
+     "rewardCap": 20
+    }
+   ],
+   "notes": [
+    "The 10% and 5% bonuses need S$800 in the calendar month; Sheng Siong and SPC need no minimum.",
+    "Fast food does not earn the dining bonus.",
+    "Rebates are paid as Daily$, which don't expire.",
+    "POSB's page says the bonus is capped at S$20 a month; it may be S$20 per category, which would mean more."
+   ],
+   "source": "https://www.posb.com.sg/personal/cards/credit-cards/posb-everyday-card",
+   "checked": "2026-12-27",
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "First year waived."
+  },
+  {
+   "id": "cimb-visa-signature",
+   "bank": "CIMB",
+   "name": "Visa Signature",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#7a0019",
+   "base": 0.2,
+   "period": "statement",
+   "minSpend": 800,
+   "rules": [
+    {
+     "id": "online",
+     "label": "10% online shopping",
+     "rate": 10,
+     "categories": [
+      "shopping"
+     ],
+     "channels": [
+      "online"
+     ]
+    },
+    {
+     "id": "groceries",
+     "label": "10% groceries",
+     "rate": 10,
+     "categories": [
+      "groceries"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "online",
+     "rewardCap": 20
+    },
+    {
+     "id": "groceries",
+     "rewardCap": 20
+    }
+   ],
+   "notes": [
+    "Needs S$800 in the statement month.",
+    "Also 10% on beauty and wellness, pet shops and vets, and cruises (not modelled).",
+    "Each category is capped at S$20, and S$100 in all."
+   ],
+   "source": "https://www.cimb.com.sg/en/personal/banking-with-us/cards/credit-cards/cimb-visa-signature.html",
+   "checked": "2026-12-27",
+   "annualFee": 0,
+   "feeNote": "No annual fee."
+  },
+  {
+   "id": "cimb-world",
+   "bank": "CIMB",
+   "name": "World Mastercard",
+   "network": "Mastercard",
+   "type": "cashback",
+   "color": "#3b0a14",
+   "base": 1,
+   "period": "statement",
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "2% dining, delivery, entertainment & taxis with S$1,000 spend",
+     "rate": 2,
+     "minSpend": 1000,
+     "categories": [
+      "dining",
+      "food_delivery",
+      "entertainment"
+     ]
+    },
+    {
+     "id": "taxi",
+     "label": "2% taxis with S$1,000 spend",
+     "rate": 2,
+     "minSpend": 1000,
+     "merchants": [
+      "grab",
+      "gojek"
+     ],
+     "capGroup": "bonus"
+    }
+   ],
+   "caps": [],
+   "notes": [
+    "1% on other spend needs S$500 in the statement month.",
+    "Luxury goods also earn 2% (not modelled)."
+   ],
+   "source": "https://www.cimb.com.sg/worldmastercard",
+   "checked": "2026-12-27",
+   "annualFee": 0,
+   "feeNote": "No annual fee."
+  },
+  {
+   "id": "hsbc-advance",
+   "bank": "HSBC",
+   "name": "Advance",
+   "network": "Visa",
+   "type": "cashback",
+   "color": "#6b0010",
+   "base": 1.5,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "2.5% when you spend over S$2,000 in the month",
+     "rate": 2.5,
+     "minSpend": 2000
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "rewardCap": 70
+    }
+   ],
+   "notes": [
+    "1.5% on everything; 2.5% once the month passes S$2,000.",
+    "All cashback is capped at S$70 a calendar month."
+   ],
+   "source": "https://hsbc.com.sg/credit-cards/products/advance",
+   "checked": "2026-12-27",
+   "annualFee": 196.2,
+   "feeNote": "First year waived, then waived with more than S$12,500 spend a year."
   }
  ]
 }
