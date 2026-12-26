@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27.1",
+ "version": "2026-12-27.2",
  "cards": [
   {
    "id": "citi-rewards",
@@ -20,20 +20,36 @@
      ],
      "excludeCategories": [
       "travel"
-     ]
+     ],
+     "capGroup": "bonus"
+    },
+    {
+     "id": "retail",
+     "label": "4 mpd at clothing & department stores",
+     "rate": 4,
+     "categories": [
+      "shopping"
+     ],
+     "channels": [
+      "contactless",
+      "mobile",
+      "chip"
+     ],
+     "capGroup": "bonus"
     }
    ],
    "caps": [
     {
-     "id": "online",
+     "id": "bonus",
      "spendCap": 1000
     }
    ],
    "notes": [
-    "Online travel and in-app mobile wallet payments are excluded."
+    "Online travel and in-app mobile wallet payments are excluded.",
+    "In shops, only clothing, shoe, bag and department stores earn 4 mpd; electronics shops do not."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
+   "source": "https://www.citibank.com.sg/credit-cards/rewards/citi-rewards-card",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "First year waived."
   },
@@ -45,6 +61,7 @@
    "type": "miles",
    "color": "#1d1d1f",
    "base": 0.4,
+   "baseOverseas": 1.2,
    "period": "calendar",
    "rules": [
     {
@@ -63,10 +80,11 @@
     }
    ],
    "notes": [
-    "Open to men too, despite the name."
+    "Open to men too, despite the name.",
+    "Tapping Apple Pay or Google Pay in a shop earns the base rate; in-app payments count as online."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
+   "source": "https://www.dbs.com.sg/personal/cards/credit-cards/dbs-woman-mastercard-card",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "First year waived."
   },
@@ -101,12 +119,11 @@
     }
    ],
    "notes": [
-    "Pick one bonus category each quarter in the UOB app.",
-    "Extra 2 mpd with S$10,000 in a UOB Lady's Savings Account (not modelled yet)."
+    "Pick one bonus category in the UOB app; a change applies from the next calendar quarter.",
+    "UOB calls the categories Fashion, Dining, Travel, Beauty & Wellness, Family, Transport and Entertainment."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
-   "unverified": true,
+   "source": "https://www.uob.com.sg/personal/cards/credit/ladys/",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "Waived automatically if you have UNI$6,500 (half with UNI$3,250)."
   },
@@ -122,12 +139,34 @@
    "rules": [
     {
      "id": "bonus",
-     "label": "4 mpd dining & travel",
+     "label": "4 mpd online & contactless on dining, shopping & travel",
      "rate": 4,
      "categories": [
       "dining",
+      "food_delivery",
+      "shopping",
       "travel"
+     ],
+     "channels": [
+      "online",
+      "contactless",
+      "mobile"
      ]
+    },
+    {
+     "id": "taxi",
+     "label": "4 mpd online & contactless on taxis",
+     "rate": 4,
+     "merchants": [
+      "grab",
+      "gojek"
+     ],
+     "channels": [
+      "online",
+      "contactless",
+      "mobile"
+     ],
+     "capGroup": "bonus"
     }
    ],
    "caps": [
@@ -137,18 +176,18 @@
     }
    ],
    "notes": [
-    "Fast food (MCC 5814) does not earn the bonus.",
+    "Only online or contactless payments earn the bonus; inserting the card does not.",
     "8 mpd if you keep S$50,000 in an HSBC Everyday Global Account (not modelled yet)."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
+   "source": "https://www.hsbc.com.sg/credit-cards/products/revolution/",
+   "checked": "2026-12-27",
    "annualFee": 0,
    "feeNote": "No annual fee."
   },
   {
    "id": "uob-ppv",
    "bank": "UOB",
-   "name": "Preferred Platinum Visa",
+   "name": "Preferred Visa",
    "network": "Visa",
    "type": "miles",
    "color": "#2b2f6b",
@@ -157,12 +196,11 @@
    "rules": [
     {
      "id": "mobile",
-     "label": "4 mpd Apple Pay / Google Pay",
+     "label": "4 mpd Apple Pay / Google Pay in shops",
      "rate": 4,
      "channels": [
       "mobile"
-     ],
-     "capGroup": "bonus"
+     ]
     },
     {
      "id": "online",
@@ -177,21 +215,26 @@
       "entertainment",
       "shopping",
       "transport"
-     ],
-     "capGroup": "bonus"
+     ]
     }
    ],
    "caps": [
     {
-     "id": "bonus",
+     "id": "mobile",
+     "spendCap": 600
+    },
+    {
+     "id": "online",
      "spendCap": 600
     }
    ],
    "notes": [
-    "Tapping the physical card does not count; pay with your phone."
+    "Tapping the physical card does not count; pay with your phone.",
+    "Mobile payments at SPC and Shell earn the base rate.",
+    "Called Preferred Platinum Visa on older cards."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
+   "source": "https://www.uob.com.sg/personal/cards/rewards/preferred-visa-card.page",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "Waived automatically if you have UNI$6,500 (half with UNI$3,250)."
   },
@@ -204,7 +247,6 @@
    "color": "#3a3a3a",
    "base": 0.4,
    "period": "statement",
-   "minSpend": 1000,
    "rules": [
     {
      "id": "tap",
@@ -214,14 +256,10 @@
       "contactless",
       "mobile"
      ],
-     "capGroup": "bonus"
-    },
-    {
-     "id": "fcy",
-     "label": "4 mpd overseas",
-     "rate": 4,
-     "overseas": true,
-     "capGroup": "bonus"
+     "local": true,
+     "capGroup": "local",
+     "minSpend": 1000,
+     "minScope": "group"
     },
     {
      "id": "petrol",
@@ -230,21 +268,36 @@
      "categories": [
       "petrol"
      ],
-     "capGroup": "bonus"
+     "local": true,
+     "capGroup": "local",
+     "minSpend": 1000,
+     "minScope": "group"
+    },
+    {
+     "id": "fcy",
+     "label": "4 mpd overseas",
+     "rate": 4,
+     "overseas": true,
+     "capGroup": "fcy",
+     "minSpend": 1000,
+     "minScope": "group"
     }
    ],
    "caps": [
     {
-     "id": "bonus",
+     "id": "local",
+     "spendCap": 1200
+    },
+    {
+     "id": "fcy",
      "spendCap": 1200
     }
    ],
    "notes": [
-    "Needs S$1,000 in a statement month before any bonus is paid."
+    "Two separate bonuses, each needing S$1,000 in a statement month: contactless and petrol together, and overseas spend."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
-   "unverified": true,
+   "source": "https://www.uob.com.sg/personal/cards/rewards/visa-signature-card.page",
+   "checked": "2026-12-27",
    "annualFee": 218,
    "feeNote": "Waived automatically if you have UNI$6,500 (half with UNI$3,250)."
   },
@@ -261,11 +314,14 @@
    "rules": [
     {
      "id": "bonus",
-     "label": "4 mpd dining, travel & overseas",
+     "label": "4 mpd dining, shopping, travel & entertainment",
      "rate": 4,
      "categories": [
       "dining",
-      "travel"
+      "food_delivery",
+      "shopping",
+      "travel",
+      "entertainment"
      ]
     },
     {
@@ -283,10 +339,11 @@
     }
    ],
    "notes": [
-    "Needs S$500 in a calendar month."
+    "Needs S$500 in a calendar month, or everything earns the base rate.",
+    "Supermarkets do not earn the bonus."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
+   "source": "https://www.maybank2u.com.sg/iwov-resources/sg/pdf/cards/xl-privileges-tp-tnc.pdf",
+   "checked": "2026-12-27",
    "annualFee": 87.2,
    "feeNote": "First two years waived, then waived with S$6,000 spend a year."
   },
@@ -298,7 +355,6 @@
    "type": "miles",
    "color": "#4a3b2a",
    "base": 0.4,
-   "baseOverseas": 1.2,
    "period": "calendar",
    "rules": [
     {
@@ -326,10 +382,11 @@
    ],
    "caps": [],
    "notes": [
-    "The 2.8 mpd overseas rate needs S$800 card spend in the month."
+    "Overseas spend earns 2.8 mpd once the month reaches S$800 (3.2 mpd from S$4,000, not modelled), else 0.4 mpd.",
+    "The petrol rate comes from MileLion; Maybank's terms don't state it."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
+   "source": "https://www.maybank2u.com.sg/iwov-resources/sg/pdf/cards/maybank-world-mastercard-tnc.pdf",
+   "checked": "2026-12-27",
    "unverified": true,
    "annualFee": 261.6,
    "feeNote": "First year waived, then waived with S$24,000 spend a year."
@@ -354,20 +411,31 @@
       "taobao",
       "tiktok-shop",
       "watsons"
-     ]
+     ],
+     "capGroup": "bonus"
+    },
+    {
+     "id": "retail",
+     "label": "4 mpd shopping",
+     "rate": 4,
+     "categories": [
+      "shopping"
+     ],
+     "capGroup": "bonus"
     }
    ],
    "caps": [
     {
-     "id": "eshop",
-     "spendCap": 1000
+     "id": "bonus",
+     "spendCap": 1100
     }
    ],
    "notes": [
-    "The 6 mpd offer ends 31 Mar 2027."
+    "The 6 mpd offer ends 31 Mar 2027.",
+    "The 4 mpd covers clothing, shoe, sports and department stores and named shops such as Amazon; electronics shops do not count."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
+   "source": "https://www.ocbc.com/personal-banking/cards/rewards-card",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "First two years waived, then waived with S$10,000 spend a year."
   },
@@ -384,11 +452,11 @@
    "rules": [],
    "caps": [],
    "notes": [
-    "General spending card: no caps, no categories."
+    "General spending card: no caps, no categories.",
+    "Up to 8 mpd on Agoda and Expedia through UOB's own booking links (not modelled)."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
-   "unverified": true,
+   "source": "https://uob.com.sg/personal/cards/travel/prvi-miles-card.page",
+   "checked": "2026-12-27",
    "annualFee": 261.6,
    "feeNote": "Waived automatically if you have UNI$6,500 (half with UNI$3,250)."
   },
@@ -407,9 +475,8 @@
    "notes": [
     "General spending card: no caps, no categories."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
-   "unverified": true,
+   "source": "https://www.citibank.com.sg/credit-cards/travel/premiermiles-card",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "Waiver on request; ask Citi."
   },
@@ -426,11 +493,11 @@
    "rules": [],
    "caps": [],
    "notes": [
-    "General spending card: no caps, no categories."
+    "General spending card: no caps, no categories.",
+    "Miles are given per S$5 spent, per transaction."
    ],
-   "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19",
-   "unverified": true,
+   "source": "https://www.dbs.com.sg/personal/cards/credit-cards/dbs-altitude-cards",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "First year waived."
   },
@@ -442,14 +509,16 @@
    "type": "cashback",
    "color": "#5b6770",
    "base": 1.7,
-   "period": "calendar",
+   "period": "statement",
    "rules": [],
    "caps": [],
    "notes": [
-    "Amex: not accepted everywhere."
+    "Amex: not accepted everywhere.",
+    "Charity, education, healthcare, utilities, government and Grab top-ups earn only 0.3%.",
+    "Extra 0.3% on contactless until 31 Jan 2027 (not modelled)."
    ],
-   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19",
+   "source": "https://www.uob.com.sg/personal/cards/cashback/absolute-cashback-card.page",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "Waiver on request; ask UOB."
   },
@@ -461,12 +530,26 @@
    "type": "cashback",
    "color": "#6d7a88",
    "base": 1.6,
-   "period": "statement",
-   "rules": [],
-   "caps": [],
-   "notes": [],
-   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19",
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "bonus",
+     "label": "2% with S$500 spend in the month",
+     "rate": 2,
+     "minSpend": 500
+    }
+   ],
+   "caps": [
+    {
+     "id": "bonus",
+     "spendCap": 2000
+    }
+   ],
+   "notes": [
+    "1.6% on everything, uncapped; 2% on the first S$2,000 in a calendar month once you spend S$500."
+   ],
+   "source": "https://www.citibank.com.sg/credit-cards/cashback/cashback-plus-card/",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "Waiver on request; ask Citi."
   },
@@ -483,7 +566,7 @@
    "rules": [
     {
      "id": "bonus",
-     "label": "6% groceries, dining, transport & petrol",
+     "label": "6% dining, groceries, transport & petrol",
      "rate": 6,
      "categories": [
       "groceries",
@@ -492,6 +575,15 @@
       "transport",
       "petrol"
      ]
+    },
+    {
+     "id": "watsons",
+     "label": "3% Watsons",
+     "rate": 3,
+     "merchants": [
+      "watsons"
+     ],
+     "capGroup": "bonus"
     }
    ],
    "caps": [
@@ -501,11 +593,11 @@
     }
    ],
    "notes": [
-    "Rates from 1 Nov 2026. Needs S$800 in the month."
+    "Rates from 1 Nov 2026. Needs S$800 in the calendar month.",
+    "Watsons 3% ends 31 Mar 2027."
    ],
-   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19",
-   "unverified": true,
+   "source": "https://www.ocbc.com/personal-banking/cards/365card.html",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "First two years waived, then waived with S$10,000 spend a year."
   },
@@ -516,7 +608,7 @@
    "network": "Visa",
    "type": "cashback",
    "color": "#00427a",
-   "base": 0.25,
+   "base": 0.2,
    "period": "statement",
    "minSpend": 800,
    "rules": [
@@ -526,6 +618,7 @@
      "rate": 6,
      "categories": [
       "dining",
+      "food_delivery",
       "groceries"
      ],
      "capGroup": "all"
@@ -538,6 +631,16 @@
       "petrol"
      ],
      "capGroup": "all"
+    },
+    {
+     "id": "ride",
+     "label": "8% Grab & Gojek rides",
+     "rate": 8,
+     "merchants": [
+      "grab",
+      "gojek"
+     ],
+     "capGroup": "all"
     }
    ],
    "caps": [
@@ -547,10 +650,11 @@
     }
    ],
    "notes": [
-    "Needs S$800 in the statement month."
+    "Needs S$800 in the statement month.",
+    "Cashback is paid out in multiples of S$10, from S$50."
    ],
-   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19",
+   "source": "https://www.citibank.com.sg/credit-cards/cashback/cash-back-card",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "Waiver on request; ask Citi."
   },
@@ -562,17 +666,19 @@
    "type": "cashback",
    "color": "#ff5a1f",
    "base": 0.3,
-   "period": "calendar",
+   "baseOverseas": 1,
+   "period": "statement",
    "minSpend": 800,
    "rules": [
     {
      "id": "bonus",
-     "label": "10% online & mobile contactless",
+     "label": "10% local online & mobile contactless",
      "rate": 10,
      "channels": [
       "online",
       "mobile"
-     ]
+     ],
+     "local": true
     }
    ],
    "caps": [
@@ -582,11 +688,12 @@
     }
    ],
    "notes": [
-    "Needs S$800 in the month."
+    "Needs S$800 in the statement month.",
+    "1% on overseas spend with no foreign currency fee, until 31 Dec 2027.",
+    "Also 10% on selected gym, telco and streaming bills, capped at S$20 (not modelled)."
    ],
-   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19",
-   "unverified": true,
+   "source": "https://www.uob.com.sg/evol",
+   "checked": "2026-12-27",
    "annualFee": 0,
    "feeNote": "No annual fee."
   },
@@ -602,28 +709,51 @@
    "minSpend": 800,
    "rules": [
     {
-     "id": "bonus",
-     "label": "8% online & contactless",
+     "id": "online",
+     "label": "8% online",
      "rate": 8,
      "channels": [
-      "online",
-      "mobile",
-      "contactless"
-     ]
+      "online"
+     ],
+     "local": true
+    },
+    {
+     "id": "mobile",
+     "label": "8% Apple Pay / Google Pay",
+     "rate": 8,
+     "channels": [
+      "mobile"
+     ],
+     "local": true
+    },
+    {
+     "id": "fcy",
+     "label": "8% overseas",
+     "rate": 8,
+     "overseas": true
     }
    ],
    "caps": [
     {
-     "id": "bonus",
-     "rewardCap": 100
+     "id": "online",
+     "rewardCap": 25
+    },
+    {
+     "id": "mobile",
+     "rewardCap": 25
+    },
+    {
+     "id": "fcy",
+     "rewardCap": 25
     }
    ],
    "notes": [
-    "Also capped at S$25 per category (not modelled yet)."
+    "Needs S$800 in the month.",
+    "Tapping the physical card in Singapore earns the base rate; pay with your phone.",
+    "Extra 2% at green merchants such as MRT and bus (not modelled)."
    ],
-   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19",
-   "unverified": true,
+   "source": "https://www.ocbc.com/personal-banking/cards/ocbc-frank-credit-card",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "First two years waived, then waived with S$10,000 spend a year."
   },
@@ -637,6 +767,7 @@
    "base": 0.3,
    "period": "calendar",
    "minSpend": 800,
+   "closedToNew": true,
    "rules": [
     {
      "id": "shop",
@@ -644,6 +775,19 @@
      "rate": 6,
      "categories": [
       "shopping"
+     ],
+     "channels": [
+      "online",
+      "contactless",
+      "mobile"
+     ]
+    },
+    {
+     "id": "transport",
+     "label": "6% transport",
+     "rate": 6,
+     "categories": [
+      "transport"
      ]
     }
    ],
@@ -651,13 +795,19 @@
     {
      "id": "shop",
      "rewardCap": 50
+    },
+    {
+     "id": "transport",
+     "rewardCap": 20
     }
    ],
    "notes": [
-    "Needs S$800 in the month."
+    "Needs S$800 in the calendar month.",
+    "DBS stopped taking new applications on 7 Sep 2026; existing cards still earn.",
+    "Also 3.25% back on in-store overseas spend in selected Asian markets, capped at S$50 (not modelled)."
    ],
-   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19",
+   "source": "https://www.dbs.com.sg/livefresh",
+   "checked": "2026-12-27",
    "unverified": true,
    "annualFee": 196.2,
    "feeNote": "First year waived."
@@ -675,13 +825,14 @@
    "rules": [
     {
      "id": "bonus",
-     "label": "5% dining, shopping & entertainment",
+     "label": "5% dining, shopping, entertainment & petrol",
      "rate": 5,
      "categories": [
       "dining",
       "food_delivery",
       "shopping",
-      "entertainment"
+      "entertainment",
+      "petrol"
      ]
     }
    ],
@@ -692,12 +843,12 @@
     }
    ],
    "notes": [
+    "Needs S$600 in each month of the quarter.",
     "Real cap is S$250 per calendar quarter; shown here as about S$83 a month.",
-    "8% for the first two quarters after sign-up."
+    "New cardholders get an extra 3% for two quarters, for cards issued until 31 Dec 2026."
    ],
-   "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19",
-   "unverified": true,
+   "source": "https://www.hsbc.com.sg/credit-cards/products/liveplus/",
+   "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "First year waived, then waived with more than S$12,500 spend a year."
   }
