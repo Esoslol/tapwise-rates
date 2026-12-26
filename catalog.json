@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19.1",
+ "version": "2026-12-27.1",
  "cards": [
   {
    "id": "citi-rewards",
@@ -33,7 +33,9 @@
     "Online travel and in-app mobile wallet payments are excluded."
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "annualFee": 196.2,
+   "feeNote": "First year waived."
   },
   {
    "id": "dbs-wwmc",
@@ -64,7 +66,9 @@
     "Open to men too, despite the name."
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "annualFee": 196.2,
+   "feeNote": "First year waived."
   },
   {
    "id": "uob-ladys",
@@ -102,7 +106,9 @@
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "Waived automatically if you have UNI$6,500 (half with UNI$3,250)."
   },
   {
    "id": "hsbc-revolution",
@@ -135,7 +141,9 @@
     "8 mpd if you keep S$50,000 in an HSBC Everyday Global Account (not modelled yet)."
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "annualFee": 0,
+   "feeNote": "No annual fee."
   },
   {
    "id": "uob-ppv",
@@ -183,7 +191,9 @@
     "Tapping the physical card does not count; pay with your phone."
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "annualFee": 196.2,
+   "feeNote": "Waived automatically if you have UNI$6,500 (half with UNI$3,250)."
   },
   {
    "id": "uob-visa-signature",
@@ -234,7 +244,9 @@
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 218,
+   "feeNote": "Waived automatically if you have UNI$6,500 (half with UNI$3,250)."
   },
   {
    "id": "maybank-xl",
@@ -274,7 +286,9 @@
     "Needs S$500 in a calendar month."
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "annualFee": 87.2,
+   "feeNote": "First two years waived, then waived with S$6,000 spend a year."
   },
   {
    "id": "maybank-world",
@@ -316,7 +330,9 @@
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 261.6,
+   "feeNote": "First year waived, then waived with S$24,000 spend a year."
   },
   {
    "id": "ocbc-rewards",
@@ -351,7 +367,9 @@
     "The 6 mpd offer ends 31 Mar 2027."
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "annualFee": 196.2,
+   "feeNote": "First two years waived, then waived with S$10,000 spend a year."
   },
   {
    "id": "uob-prvi",
@@ -370,7 +388,9 @@
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 261.6,
+   "feeNote": "Waived automatically if you have UNI$6,500 (half with UNI$3,250)."
   },
   {
    "id": "citi-pm",
@@ -389,7 +409,9 @@
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "Waiver on request; ask Citi."
   },
   {
    "id": "dbs-altitude",
@@ -408,7 +430,9 @@
    ],
    "source": "https://milelion.com/2026/05/11/the-milelions-2026-credit-card-strategy/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "First year waived."
   },
   {
    "id": "uob-absolute",
@@ -425,7 +449,9 @@
     "Amex: not accepted everywhere."
    ],
    "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "annualFee": 196.2,
+   "feeNote": "Waiver on request; ask UOB."
   },
   {
    "id": "citi-cbplus",
@@ -440,7 +466,9 @@
    "caps": [],
    "notes": [],
    "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "annualFee": 196.2,
+   "feeNote": "Waiver on request; ask Citi."
   },
   {
    "id": "ocbc-365",
@@ -477,7 +505,9 @@
    ],
    "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "First two years waived, then waived with S$10,000 spend a year."
   },
   {
    "id": "citi-cashback",
@@ -520,7 +550,9 @@
     "Needs S$800 in the statement month."
    ],
    "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "annualFee": 196.2,
+   "feeNote": "Waiver on request; ask Citi."
   },
   {
    "id": "uob-evol",
@@ -554,7 +586,9 @@
    ],
    "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 0,
+   "feeNote": "No annual fee."
   },
   {
    "id": "ocbc-frank",
@@ -589,7 +623,9 @@
    ],
    "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "First two years waived, then waived with S$10,000 spend a year."
   },
   {
    "id": "dbs-live-fresh",
@@ -622,7 +658,9 @@
    ],
    "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "First year waived."
   },
   {
    "id": "hsbc-liveplus",
@@ -659,7 +697,9 @@
    ],
    "source": "https://blog.moneysmart.sg/credit-cards/best-cashback-credit-cards-singapore-review/",
    "checked": "2026-12-19",
-   "unverified": true
+   "unverified": true,
+   "annualFee": 196.2,
+   "feeNote": "First year waived, then waived with more than S$12,500 spend a year."
   }
  ]
 }
