@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27.4",
+ "version": "2026-12-31.1",
  "cards": [
   {
    "id": "citi-rewards",
@@ -126,6 +126,63 @@
    "checked": "2026-12-27",
    "annualFee": 196.2,
    "feeNote": "Waived automatically if you have UNI$6,500 (half with UNI$3,250)."
+  },
+  {
+   "id": "uob-ladys-solitaire",
+   "bank": "UOB",
+   "name": "Lady's Solitaire",
+   "network": "Mastercard",
+   "type": "miles",
+   "color": "#7a1f4f",
+   "base": 0.4,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "chosen",
+     "label": "4 mpd on your first chosen category",
+     "rate": 4,
+     "chooseFrom": [
+      "dining",
+      "shopping",
+      "travel",
+      "transport",
+      "entertainment",
+      "groceries"
+     ]
+    },
+    {
+     "id": "chosen2",
+     "label": "4 mpd on your second chosen category",
+     "rate": 4,
+     "chooseFrom": [
+      "dining",
+      "shopping",
+      "travel",
+      "transport",
+      "entertainment",
+      "groceries"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "chosen",
+     "spendCap": 750
+    },
+    {
+     "id": "chosen2",
+     "spendCap": 750
+    }
+   ],
+   "annualFee": 414.2,
+   "feeNote": "First year free. Waived with UNI$10,000 (half with UNI$5,000); ask in the UOB TMRW app.",
+   "notes": [
+    "Pick two bonus categories in the UOB app; a change applies from the next calendar quarter.",
+    "Each category earns 4 mpd on up to S$750 a month (S$1,500 in total), from 1 Aug 2025.",
+    "UOB calls the categories Fashion, Dining, Travel, Beauty & Wellness, Family, Transport and Entertainment. Travel counts airlines and hotels only."
+   ],
+   "source": "https://www.uob.com.sg/ladys-tncs",
+   "checked": "2026-12-31"
   },
   {
    "id": "hsbc-revolution",
