@@ -1,5 +1,5 @@
 {
- "version": "2026-12-31.1",
+ "version": "2027-01-01.1",
  "cards": [
   {
    "id": "citi-rewards",
@@ -183,6 +183,52 @@
    ],
    "source": "https://www.uob.com.sg/ladys-tncs",
    "checked": "2026-12-31"
+  },
+  {
+   "id": "mari-credit",
+   "bank": "MariBank",
+   "name": "Mari Credit Card",
+   "network": "Mastercard",
+   "type": "cashback",
+   "color": "#ff5a1f",
+   "base": 0,
+   "period": "calendar",
+   "rules": [
+    {
+     "id": "local",
+     "label": "1.5% on local spend, no cap",
+     "rate": 1.5,
+     "local": true,
+     "excludeCategories": [
+      "bills"
+     ]
+    },
+    {
+     "id": "overseas",
+     "label": "1.5% on overseas spend",
+     "rate": 1.5,
+     "overseas": true,
+     "excludeCategories": [
+      "bills"
+     ]
+    }
+   ],
+   "caps": [
+    {
+     "id": "overseas",
+     "spendCap": 1500
+    }
+   ],
+   "annualFee": 0,
+   "feeNote": "No annual fee.",
+   "notes": [
+    "No minimum spend and no foreign currency fee.",
+    "Overseas cashback counts up to S$1,500 of spend a month (promotion until 31 Dec 2027).",
+    "Shopee payments earn 1.5% as Shopee Coins instead of cashback.",
+    "No cashback on wallet top-ups (GrabPay, YouTrip, ShopeePay), bills, insurance, government payments, AXS and similar."
+   ],
+   "source": "https://www.maribank.sg/product/mari-credit-card",
+   "checked": "2027-01-01"
   },
   {
    "id": "hsbc-revolution",
